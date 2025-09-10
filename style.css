@@ -1,0 +1,19 @@
+li {
+    list-style: none;
+    border: 1px solid;
+    width: 100px;
+    text-align: center;
+    padding: 10px;
+    font-size: 25px;
+    font-family: sans-serif;
+    transition: 1s;
+
+}
+
+li:hover {
+    color: rgb(204, 36, 36);
+    background: rgb(0, 0, 0);
+    transform: translateX(25px);
+    transition: 0.1s;
+    font-weight: bold;
+}
